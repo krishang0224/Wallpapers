@@ -9,5 +9,7 @@ Here are my wallpapers, not a lot for now, but I'll keep adding more to the repo
   </tr>
   <tr>
     <td width="33%"><img src="./Wallpapers/Yellow City.jpg" width="100%" alt="Yellow City"></td>
+    <td width="33%"><img src="./Wallpapers/file.jpg" width="100%" alt="Yellow City"></td>
+    <td width="33%"><img src="./Wallpapers/snowy-mountains-with-moon-frozen-peaks-under-a-winter-moon-o3-2880x1800.jpg" width="100%" alt="Yellow City"></td>
   </tr>
 </table>
